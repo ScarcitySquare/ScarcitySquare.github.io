@@ -43,3 +43,13 @@ theme = "PaperMod"
   name = "Archives"
   url = "/archives/"
   weight = 20
+
+[[menu.main]]
+  identifier = "subscribe"
+  name = "Subscribe"
+  url = "/subscribe/"
+  weight = 30
+
+[params.kit]
+  formId = "10352640"
+  formUid = "6602103c43"

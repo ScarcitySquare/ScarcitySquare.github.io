@@ -1,0 +1,96 @@
+{{- $formId := site.Params.kit.formId -}}
+{{- $formUid := site.Params.kit.formUid -}}
+<section class="kit-subscribe-box" id="subscribe" aria-label="Email subscription">
+  <div class="kit-subscribe-inner">
+    <h3 class="kit-subscribe-title">Get notified on new posts &amp; experiments</h3>
+    <p class="kit-subscribe-desc">
+      Only new research posts with <strong>0 spam</strong>, unsubscribe anytime.
+    </p>
+    {{- if $formId }}
+    <form
+      class="kit-subscribe-form"
+      action="https://app.kit.com/forms/{{ $formId }}/subscriptions"
+      method="post"
+      data-sv-form="{{ $formId }}"
+      {{- with $formUid }} data-uid="{{ . }}"{{- end }}
+      data-format="inline"
+      target="_blank"
+    >
+      <input
+        class="kit-subscribe-input"
+        type="email"
+        name="email_address"
+        placeholder="your@email.com"
+        aria-label="Email address"
+        autocomplete="email"
+        required
+      />
+      <button class="kit-subscribe-btn" type="submit">Subscribe</button>
+    </form>
+    {{- else }}
+    <p class="kit-subscribe-note">
+      <em>Kit.com Form ID not configured yet &mdash; set <code>params.kit.formId</code> in <code>hugo.toml</code> to activate signup.</em>
+    </p>
+    {{- end }}
+  </div>
+</section>
+
+<style>
+  .kit-subscribe-box {
+    margin: 2.25rem 0 1.25rem;
+    padding: 1.35rem 1.5rem;
+    background: var(--entry);
+    border: 1px solid var(--border);
+    border-radius: var(--radius, 8px);
+  }
+  .kit-subscribe-title {
+    margin: 0 0 0.45rem;
+    font-size: 1.1rem;
+    font-weight: 700;
+    color: var(--primary);
+  }
+  .kit-subscribe-desc {
+    margin: 0 0 1rem;
+    font-size: 0.92rem;
+    line-height: 1.55;
+    color: var(--secondary);
+  }
+  .kit-subscribe-form {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.6rem;
+  }
+  .kit-subscribe-input {
+    flex: 1 1 220px;
+    min-width: 0;
+    padding: 0.6rem 0.85rem;
+    font-size: 0.95rem;
+    color: var(--primary);
+    background: var(--theme);
+    border: 1px solid var(--border);
+    border-radius: 6px;
+  }
+  .kit-subscribe-input:focus {
+    outline: 2px solid var(--primary);
+    outline-offset: 1px;
+  }
+  .kit-subscribe-btn {
+    padding: 0.6rem 1.15rem;
+    font-size: 0.95rem;
+    font-weight: 600;
+    color: var(--theme);
+    background: var(--primary);
+    border: 1px solid var(--primary);
+    border-radius: 6px;
+    cursor: pointer;
+    transition: opacity 0.15s ease;
+  }
+  .kit-subscribe-btn:hover {
+    opacity: 0.86;
+  }
+  .kit-subscribe-note {
+    margin: 0;
+    font-size: 0.88rem;
+    color: var(--secondary);
+  }
+</style>
