@@ -28,6 +28,16 @@ theme = "PaperMod"
   TocOpen = false
   math = true
 
+  [params.label]
+    text = "Scarcity Square"
+    iconHeight = 28
+    iconSVG = "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"28\" height=\"28\" viewBox=\"0 0 28 28\" fill=\"none\" aria-hidden=\"true\"><rect x=\"1.75\" y=\"1.75\" width=\"24.5\" height=\"24.5\" rx=\"4\" stroke=\"currentColor\" stroke-width=\"2\"/><rect x=\"9\" y=\"9\" width=\"10\" height=\"10\" rx=\"1.25\" fill=\"currentColor\"/></svg>"
+
+  [params.assets]
+    favicon = "/favicon.svg"
+    favicon16x16 = "/favicon.svg"
+    favicon32x32 = "/favicon.svg"
+
   [params.homeInfoParams]
     Title = "Experiments Collection"
     Content = "A collection of miscellaneous quantitative research experiments and ideas."
