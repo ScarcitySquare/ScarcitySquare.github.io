@@ -166,14 +166,6 @@ Rather than a replacement for broad indices, the Magic Formula works best as an 
 
 ---
 
-## Video and contact
-
-- Channel: [ScarcitySquare on YouTube](https://www.youtube.com/@ScarcitySquare)
-- Related video: [Does the Magic Formula Still Beat the Market? (2017–2026 Backtest)](https://youtu.be/SNKRYjuQVtw)
-- Contact: [contact@scarcitysquare.com](mailto:contact@scarcitysquare.com)
-
----
-
 ## Disclaimer
 
 This post is research and education, not investment advice. Backtested results are not a forecast, and past performance does not predict future returns. The sample has known limits, including survivorship bias from using currently listed tickers.
