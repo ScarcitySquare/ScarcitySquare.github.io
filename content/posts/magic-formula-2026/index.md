@@ -15,6 +15,8 @@ Does the 2005 arithmetic rule still hold up after two decades?
 
 It's easy to find screeners online — which I consider to be great tools — but concrete evaluations are rather rare, so here is my honest take.
 
+A video version of this study is on YouTube: **[Does the Magic Formula Still Beat the Market? (2017–2026 Backtest)](https://youtu.be/SNKRYjuQVtw)**.
+
 To answer it without lookahead bias, I started from the full NYSE and NASDAQ tradable universe and removed incomplete entries, leaving `4,022` tickers with complete price history and SEC EDGAR XBRL filings. At every rebalance date, all `4,022` stocks are dynamically re-screened using only past prices and SEC reports already filed on or before that trade date, with `0.10%` transaction costs applied per trade:
 
 - **Trading history:** at least `220` prior trading days
@@ -161,6 +163,14 @@ Fitting to realized returns aside, combining the best predictors and sweeping ac
 The magic in the formula remains. Even in modern markets, pairing business quality with valuation and holding for a full year generates substantial excess return over the eligible universe. Percentile ranks are a clean, outlier-safe way to build a passive annual top-30 basket, while raw normalized scores preserve tail magnitude and offer stronger linear predictive power for active sizing.
 
 Rather than a replacement for broad indices, the Magic Formula works best as an optional equity diversifier alongside standard tools like index funds or bonds - and paired with a growth index like the NASDAQ-100, it lifts risk-adjusted return while cushioning rate-hike drawdowns.
+
+---
+
+## Video and contact
+
+- Channel: [ScarcitySquare on YouTube](https://www.youtube.com/@ScarcitySquare)
+- Related video: [Does the Magic Formula Still Beat the Market? (2017–2026 Backtest)](https://youtu.be/SNKRYjuQVtw)
+- Contact: [contact@scarcitysquare.com](mailto:contact@scarcitysquare.com)
 
 ---
 

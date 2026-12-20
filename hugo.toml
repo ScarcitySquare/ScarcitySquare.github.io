@@ -60,6 +60,12 @@ theme = "PaperMod"
   url = "/subscribe/"
   weight = 30
 
+[[menu.main]]
+  identifier = "media"
+  name = "Media"
+  url = "/media/"
+  weight = 40
+
 [params.kit]
   formId = "10352640"
   formUid = "6602103c43"
