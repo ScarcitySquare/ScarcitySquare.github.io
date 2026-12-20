@@ -161,3 +161,9 @@ Fitting to realized returns aside, combining the best predictors and sweeping ac
 The magic in the formula remains. Even in modern markets, pairing business quality with valuation and holding for a full year generates substantial excess return over the eligible universe. Percentile ranks are a clean, outlier-safe way to build a passive annual top-30 basket, while raw normalized scores preserve tail magnitude and offer stronger linear predictive power for active sizing.
 
 Rather than a replacement for broad indices, the Magic Formula works best as an optional equity diversifier alongside standard tools like index funds or bonds - and paired with a growth index like the NASDAQ-100, it lifts risk-adjusted return while cushioning rate-hike drawdowns.
+
+---
+
+## Disclaimer
+
+This post is research and education, not investment advice. Backtested results are not a forecast, and past performance does not predict future returns. The sample has known limits, including survivorship bias from using currently listed tickers.
