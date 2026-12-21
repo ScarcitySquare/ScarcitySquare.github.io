@@ -40,7 +40,7 @@ theme = "PaperMod"
 
   [params.homeInfoParams]
     Title = "Experiments Collection"
-    Content = "A collection of miscellaneous quantitative research experiments and ideas."
+    Content = "A collection of miscellaneous quantitative research experiments and ideas. Code is on [GitHub](https://github.com/ScarcitySquare/experiments)."
 
 [[menu.main]]
   identifier = "posts"

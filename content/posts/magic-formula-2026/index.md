@@ -17,6 +17,8 @@ It's easy to find screeners online — which I consider to be great tools — bu
 
 A video version of this study is on YouTube: **[Does the Magic Formula Still Beat the Market? (2017–2026 Backtest)](https://youtu.be/SNKRYjuQVtw)**.
 
+The code and notebook are in the [Magic Formula experiment](https://github.com/ScarcitySquare/experiments/tree/main/magic-formula) on GitHub.
+
 To answer it without lookahead bias, I started from the full NYSE and NASDAQ tradable universe and removed incomplete entries, leaving `4,022` tickers with complete price history and SEC EDGAR XBRL filings. At every rebalance date, all `4,022` stocks are dynamically re-screened using only past prices and SEC reports already filed on or before that trade date, with `0.10%` transaction costs applied per trade:
 
 - **Trading history:** at least `220` prior trading days
