@@ -1,0 +1,54 @@
+/* Homepage: keep the intro and post list compact. */
+.list:has(.home-info) .main {
+    padding-top: 16px;
+    padding-bottom: 16px;
+}
+
+.list:has(.home-info) .home-info.first-entry {
+    min-height: 0;
+    margin: 0.85rem 0 1rem;
+    justify-content: flex-start;
+}
+
+.list:has(.home-info) .home-info .entry-header h1 {
+    font-size: 30px;
+    line-height: 1.2;
+}
+
+.list:has(.home-info) .home-info .entry-content {
+    margin: 8px 0 0;
+}
+
+.list:has(.home-info) .home-info .entry-content p {
+    margin-block: 0;
+}
+
+.list:has(.home-info) .home-info .entry-footer:empty {
+    display: none;
+}
+
+.list:has(.home-info) .post-entry {
+    margin-bottom: 12px;
+    padding: 14px 18px;
+}
+
+.list:has(.home-info) .post-entry .entry-header h2 {
+    font-size: 22px;
+    line-height: 1.25;
+}
+
+.list:has(.home-info) .post-entry .entry-content {
+    margin: 6px 0;
+    line-height: 1.45;
+}
+
+@media screen and (max-width: 768px) {
+    .list:has(.home-info) .home-info.first-entry {
+        min-height: 0;
+        margin: 0.7rem 0 0.85rem;
+    }
+
+    .list:has(.home-info) .post-entry {
+        padding: 12px 14px;
+    }
+}
